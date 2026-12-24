@@ -79,7 +79,7 @@ The source code of my products is private.
 ### Free resources
 
 - **[openshift-gitops-platform](https://github.com/ITMan-1/openshift-gitops-platform)**: OpenShift GitOps reference platform with docs and runbooks.
-- **[cka](https://github.com/ITMan-1/cka)**: labs, manifests and scripts from my Kubernetes Administration Bootcamp.
+- **[kubernetes-onprem-platform-lab](https://github.com/ITMan-1/kubernetes-onprem-platform-lab)**: reference architecture, install scripts and 8 labs to build and run Kubernetes on your own VMs (my 5-day bootcamp).
 - **Exam guides** on my blog: [RHCSA](https://www.ismailaitzaid.com/en/blog/rhcsa-ex200-exam-guide) · [RHCE](https://www.ismailaitzaid.com/en/blog/rhce-ex294-exam-guide) · [EX280](https://www.ismailaitzaid.com/en/blog/ex280-openshift-exam-guide) · [CKA](https://www.ismailaitzaid.com/en/blog/cka-exam-guide) · [CKS](https://www.ismailaitzaid.com/en/blog/cks-exam-guide)
 - **My path to RHCA**: [From engineering school to Red Hat Certified Architect](https://www.ismailaitzaid.com/en/blog/engineer-to-architect-rhca-path)
 
