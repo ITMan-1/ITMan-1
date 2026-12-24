@@ -61,6 +61,12 @@ Also: **CKA**, **CKS**, **AWS Solutions Architect Professional**, **Microsoft De
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
 </p>
 
+### Featured project
+
+<a href="https://github.com/ITMan-1/openshift-gitops-platform"><img src="https://raw.githubusercontent.com/ITMan-1/openshift-gitops-platform/main/docs/diagrams/platform-architecture.png" alt="OpenShift GitOps platform" width="100%"></a>
+
+**[openshift-gitops-platform](https://github.com/ITMan-1/openshift-gitops-platform)**: a production-style reference for running Red Hat OpenShift from Git. OpenShift GitOps (Argo CD) app of apps for dev, staging and prod, multi-tenant guardrails, RBAC, monitoring, OADP backups, ACS policies as code, architecture decision records, runbooks and a [reference architecture PDF](https://github.com/ITMan-1/openshift-gitops-platform/blob/main/docs/OpenShift_GitOps_Platform_Reference_Architecture.pdf).
+
 ### Products I build
 
 | Product | What it is |
@@ -72,6 +78,7 @@ The source code of my products is private.
 
 ### Free resources
 
+- **[openshift-gitops-platform](https://github.com/ITMan-1/openshift-gitops-platform)**: OpenShift GitOps reference platform with docs and runbooks.
 - **[cka](https://github.com/ITMan-1/cka)**: labs, manifests and scripts from my Kubernetes Administration Bootcamp.
 - **Exam guides** on my blog: [RHCSA](https://www.ismailaitzaid.com/en/blog/rhcsa-ex200-exam-guide) · [RHCE](https://www.ismailaitzaid.com/en/blog/rhce-ex294-exam-guide) · [EX280](https://www.ismailaitzaid.com/en/blog/ex280-openshift-exam-guide) · [CKA](https://www.ismailaitzaid.com/en/blog/cka-exam-guide) · [CKS](https://www.ismailaitzaid.com/en/blog/cks-exam-guide)
 - **My path to RHCA**: [From engineering school to Red Hat Certified Architect](https://www.ismailaitzaid.com/en/blog/engineer-to-architect-rhca-path)
